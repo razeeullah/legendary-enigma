@@ -97,7 +97,7 @@ export const HOTEL_CONFIG = {
   brandName: 'Grand Montis',
   fullName: 'Grand Montis Hotel',
   tagline: 'Thandiani · Abbottabad',
-  canonicalBase: 'https://razeeullah.github.io/grandmontishotel/',
+  canonicalBase: 'https://razeeullah.github.io/legendary-enigma/',
   address: 'Main Thandiani Road, Gali Banian, Abbottabad',
   regionLabel: 'Thandiani · Abbottabad · Pakistan',
   elevationMeters: 2750,
@@ -118,7 +118,7 @@ export const HOTEL_CONFIG = {
   generalWhatsAppInquiry:
     'Assalam-o-Alaikum Grand Montis, I would like to ask about a stay.',
   shareWhatsAppText:
-    'Grand Montis Hotel, Thandiani — quiet hotel in the pines above Abbottabad, rooms from Rs 9,000 per room / night. Have a look: https://razeeullah.github.io/grandmontishotel/',
+    'Grand Montis Hotel, Thandiani — quiet hotel in the pines above Abbottabad, rooms from Rs 9,000 per room / night. Have a look: https://razeeullah.github.io/legendary-enigma/',
 };
 
 export const PRIMARY_NAV = [

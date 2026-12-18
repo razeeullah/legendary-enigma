@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://razeeullah.github.io/grandmontishotel/sitemap.xml
+Sitemap: https://razeeullah.github.io/legendary-enigma/sitemap.xml
