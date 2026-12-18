@@ -1072,7 +1072,7 @@
 /* Scroll Film */
 .film {
   padding: 0;
-  height: 330svh;
+  height: 560svh;
   position: relative;
   background: var(--surface-pine-deep);
   color: var(--ink-on-dark);
@@ -1294,7 +1294,7 @@
 
 @media (max-width: 900px) {
   .film {
-    height: 360svh;
+    height: 520svh;
   }
 
   .film-head {

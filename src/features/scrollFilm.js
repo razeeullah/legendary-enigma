@@ -18,12 +18,18 @@ export function initScrollFilm() {
   const playBtn = qs('#filmPlay');
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  const FILM_PLAYBACK_RATE = 0.72;
+  const SCROLL_DAMPING = 0.065;
+
   let duration = 36.17;
   let shown = 0;
   let playing = false;
   let playScrollY = 0;
   let rafId = null;
   let activeIndex = -1;
+
+  video.defaultPlaybackRate = FILM_PLAYBACK_RATE;
+  video.playbackRate = FILM_PLAYBACK_RATE;
 
   if (reduced && hint) {
     hint.textContent = 'Press play to watch the film';
@@ -82,7 +88,7 @@ export function initScrollFilm() {
     }
 
     const target = readScrollProgress();
-    shown += (target - shown) * 0.14;
+    shown += (target - shown) * SCROLL_DAMPING;
     if (Math.abs(target - shown) < 0.0004) shown = target;
     setChapter(shown);
 
@@ -162,6 +168,7 @@ export function initScrollFilm() {
         return;
       }
       if (shown >= 0.99 || video.ended) video.currentTime = 0;
+      video.playbackRate = FILM_PLAYBACK_RATE;
       playing = true;
       playScrollY = window.scrollY;
       startLoop();
