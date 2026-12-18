@@ -1,0 +1,75 @@
+/* Grand Montis Design System — Architectural Limestone & Pine Tokens */
+:root {
+  /* Neutral surface hierarchy */
+  --surface-paper: #f7f4ee;
+  --surface-ivory: #eee9de;
+  --surface-card: #ffffff;
+  --surface-sage: #dce3dc;
+  --surface-pine: #16251d;
+  --surface-pine-light: #203429;
+  --surface-pine-deep: #101b15;
+
+  /* Ink & contrast hierarchy */
+  --ink-primary: #18221c;
+  --ink-muted: #525e56;
+  --ink-sage-muted: #2f3e35;
+  --ink-on-dark: #f4f0e8;
+  --ink-on-dark-muted: rgba(244, 240, 232, 0.78);
+
+  /* Restrained accent palette */
+  --accent-rust: #8c4026;
+  --accent-rust-hover: #70311c;
+  --accent-gold: #b8965d;
+  --accent-gold-soft: #e2cfa8;
+
+  /* Hairlines & semantic status */
+  --border-subtle: rgba(24, 34, 28, 0.14);
+  --border-strong: rgba(24, 34, 28, 0.28);
+  --border-on-dark: rgba(244, 240, 232, 0.18);
+  --status-error-bg: #fdf2f0;
+  --status-error-border: #d99b92;
+  --status-error-ink: #7a2418;
+
+  /* Typography */
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Source Sans 3", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+
+  /* Spacing & container scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --section-py: clamp(4.5rem, 7.5vw, 7rem);
+  --container-max: 1180px;
+  --container-wide: 1380px;
+  --gutter: clamp(18px, 3vw, 32px);
+
+  /* Crisp architectural geometry */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 4px;
+  --radius-pill: 999px;
+  --shadow-card: none;
+  --shadow-elevated: 0 20px 48px rgba(10, 18, 14, 0.22);
+
+  /* Z-index scale */
+  --z-stage-ui: 3;
+  --z-stage-rail: 4;
+  --z-header: 50;
+  --z-mobile-bar: 55;
+  --z-ribbon: 60;
+  --z-toast: 80;
+  --z-cookie: 85;
+  --z-pitch-bar: 90;
+  --ease-out: cubic-bezier(0.22, 0.61, 0.36, 1);
+}

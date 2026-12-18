@@ -1,0 +1,188 @@
+/* Grand Montis Design System — Base Typography & Accessibility */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  overflow-x: clip;
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: 1.62;
+  color: var(--ink-primary);
+  background: var(--surface-paper);
+  -webkit-font-smoothing: antialiased;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+::selection {
+  background: var(--accent-rust);
+  color: #fff;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button,
+input,
+select {
+  min-height: 44px;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.012em;
+  margin: 0;
+  color: var(--surface-pine);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-rust);
+  outline-offset: 3px;
+  border-radius: var(--radius-sm);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  top: -120px;
+  left: var(--space-4);
+  z-index: 200;
+  background: var(--surface-pine);
+  color: var(--ink-on-dark);
+  padding: var(--space-3) var(--space-5);
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  top: var(--space-4);
+}
+
+.wrap {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+section {
+  padding: var(--section-py) 0;
+  scroll-margin-top: 84px;
+}
+
+.section-compact-top {
+  padding-top: var(--space-6);
+}
+
+.eyebrow {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.eyebrow--light {
+  color: var(--accent-gold-soft);
+}
+
+.eyebrow--centered {
+  text-align: center;
+}
+
+.sec-head {
+  max-width: 660px;
+  margin: 0 0 clamp(2.25rem, 4vw, 3.25rem);
+}
+
+.sec-head--centered {
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.sec-head--spaced {
+  margin-top: clamp(3.25rem, 6vw, 5rem);
+}
+
+.sec-head h2 {
+  font-size: clamp(2.2rem, 4.2vw, 3.35rem);
+  margin: 10px 0 14px;
+}
+
+.sec-head p {
+  color: var(--ink-muted);
+  font-size: 1.05rem;
+  max-width: 54ch;
+  margin: 0;
+}
+
+.sec-head--centered p {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.6s var(--ease-out), transform 0.6s var(--ease-out);
+}
+
+.reveal.in {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
